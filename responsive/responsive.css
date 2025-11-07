@@ -1,0 +1,206 @@
+@media screen and (max-width: 1024px) {
+  /* ===================== navbar ===================== */
+  .navbar .container .nav-menu ul li {
+    padding: 0 10px;
+  }
+
+  .navbar .container .nav-menu ul li a {
+    font-size: 16px;
+  }
+
+  .feature .container .row .col33 .box {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  /* ===================== hamburger ===================== */
+  .navbar .container .hamburger {
+    display: inline;
+    color: #000000;
+  }
+
+  .navbar .container .nav-menu ul {
+    display: block;
+    position: absolute;
+    top: 101px;
+    background: linear-gradient(rgb(222, 235, 224), rgb(178, 179, 178));
+    width: 100%;
+    left: 0;
+    text-align: center;
+    z-index: 100;
+  }
+
+  .navbar .container .nav-menu ul li {
+    padding: 15px 0;
+  }
+
+  .navbar .container .nav-menu ul li a {
+    font-size: 16px;
+  }
+  .banner .container .row .col100 .text h1 {
+    font-size: 45px;
+  }
+  .about .container .row .col50 {
+    max-width: 100%;
+    flex: 100%;
+    text-align: center;
+  }
+
+  .service .container .row .col25 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+
+  .feature .container .row .col100 .text h3 {
+    font-size: 45px;
+    padding-right: 100px;
+    padding-left: 100px;
+  }
+
+  .feature .container .row .col100 .text p {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .feature .container .row .col25 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+
+  .blog .container .row .col25 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+  .plan .container .row .col33 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+  .plan .container .row .col33 .pricing-card {
+    margin-top: 10px;
+  }
+  .email .container .row .col50 {
+    max-width: 100%;
+    flex: 100%;
+    text-align: center;
+  }
+  .push .container .row .col50 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .footer .container .row .col25 {
+    max-width: 33.33%;
+    flex: 0 0 33.33%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .banner .container .row .col100 .text h1 {
+    font-size: 40px;
+  }
+
+  .about .container .row .col50 .text h3 {
+    font-size: 40px;
+  }
+  .plan .container .row .col33 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+  .plan .container .row .col33 .pricing-card {
+    margin-top: 10px;
+  }
+
+  .service .container .row .col100 .text h3 {
+    font-size: 45px;
+  }
+  .service .container .row .col25 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .feature .container .row .col100 .text h3 {
+    font-size: 40px;
+    padding-right: 50px;
+    padding-left: 50px;
+  }
+
+  .feature .container .row .col100 .text p {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .feature .container .row .col25 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .footer .container .row .col25 {
+    max-width: 50%;
+    flex: 0 0 50%;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .banner .container .row .col100 .text h1 {
+    font-size: 30px;
+  }
+
+  .about .container .row .col50 .text h3 {
+    font-size: 30px;
+  }
+
+  .push .container .row .col50 .text h3 {
+    font-size: 40px;
+  }
+
+  .feature .container .row .col100 .text h3 {
+    font-size: 30px;
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+
+  .feature .container .row .col100 .text p {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .footer .container .row .col25 {
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+    .banner .container .row .col100 .text h1 {
+    font-size: 25px;
+  }
+  .service .container .row .col100 .text h3 {
+    font-size: 30px;
+  }
+
+  .feature .container .row .col100 .text h3 {
+    font-size: 25px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .feature .container .row .col100 .text p {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .plan .container .row .col100 .text h3 {
+    font-size: 30px;
+  }
+  .blog .container .row .col100 .text h3 {
+    font-size: 30px;
+  }
+
+  .testimonial .container .row .col100 .text h3 {
+    font-size: 30px;
+  }
+      .push .container .row .col50 .text h3 {
+        font-size: 30px;
+    }
+}
